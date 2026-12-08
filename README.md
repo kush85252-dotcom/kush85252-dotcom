@@ -16,6 +16,7 @@ I build practical software, explore new technologies, and improve my programming
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
 ### 🚀 Featured Project
+**[flowdesk](https://github.com/kush85252-dotcom/flowdesk)**
 
 **[Smart File Manager](https://github.com/kush85252-dotcom/smart-file-manager)**
 
